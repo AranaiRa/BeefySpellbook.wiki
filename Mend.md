@@ -1,7 +1,8 @@
 # Mend
 **School:** Alteration
 
-## Mechanics
+***
+
 Upon casting, the spell generates a **Value Threshold**—a number that the target item's gold value is compared against—using the following formula.
 
 `(min(Magnitude, 100) / 50)^2 * ( (Int * 1.25)^2 + (Wil * 0.75)^2 )`
@@ -15,24 +16,22 @@ The target object's gold value is compared to the Value Threshold to determine h
 
 A Mend spell can never repair an object to a higher condition percentage than the caster's Alteration score. If the caster's Alteration exceeds 100, it is treated as 100 for this limit.
 
-## Stock Spells
-
-### Darning
-Mend 3pts - 12pts on Touch
-* **ID**: bsb_mend_basic
-* **Vendors**: _None Currently_
 ***
-### Artisan's Touch
-Mend 45pts - 55pts on Touch
+
+### Stock Spells
+
+**Artisan's Touch** :: Mend 45pts - 55pts on Touch
 * **ID**: bsb_mend_intermediate
 * **Vendors**: _None Currently_
 ***
-### Forge Anew
-Mend 85pts on Touch
+**Darning** :: Mend 3pts - 12pts on Touch
+* **ID**: bsb_mend_basic
+* **Vendors**: _None Currently_
+***
+**Forge Anew** :: Mend 85pts on Touch
 * **ID**: bsb_mend_master
 * **Vendors**: _None Currently_
 ***
-### Wild Mending
-Mend 15pts - 75pts on Touch
+**Wild Mending** :: Mend 15pts - 75pts on Touch
 * **ID**: bsb_mend_wild
 * **Vendors**: _None Currently_
