@@ -22,21 +22,29 @@ A Mend spell can never repair an object to a higher condition percentage than th
 
 ***
 
-**Artisan's Touch** :: Mend 45pts - 55pts on Touch
-* **ID**: `bsb_mend_intermediate`
-* **Vendors**: _None Currently_
+**Artisan's Touch** (`bsb_mend_intermediate`)
+> Mend 45pts - 55pts on Touch
+
+> Vendors: 
+> * None Currently
 
 
-**Darning** :: Mend 3pts - 12pts on Touch
-* **ID**: `bsb_mend_basic`
-* **Vendors**: _None Currently_
+**Darning** (`bsb_mend_basic`)
+> Mend 3pts - 12pts on Touch
+
+> Vendors: 
+> * None Currently
 
 
-**Forge Anew** :: Mend 85pts on Touch
-* **ID**: `bsb_mend_master`
-* **Vendors**: _None Currently_
+**Forge Anew** (`bsb_mend_master`)
+> Mend 85pts on Touch
+
+> Vendors: 
+> * None Currently
 
 
-**Wild Mending** :: Mend 15pts - 75pts on Touch
-* **ID**: `bsb_mend_wild`
-* **Vendors**: _None Currently_
+**Wild Mending** (`bsb_mend_wild`)
+> Mend 15pts - 75pts on Touch
+
+> Vendors: 
+> * None Currently
