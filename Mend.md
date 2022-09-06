@@ -1,6 +1,8 @@
 # Mend
 **School:** Alteration
 
+**Restrictions**: No enchanting, No self-casting
+
 ***
 
 Upon casting, the spell generates a **Value Threshold**—a number that the target item's gold value is compared against—using the following formula.
