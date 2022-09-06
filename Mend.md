@@ -1,7 +1,9 @@
 # Mend
 **School:** Alteration
 
-**Restrictions**: No enchanting, No self-casting
+**Restrictions**: 
+* No Enchanting
+* Touch/Target Only
 
 ***
 
