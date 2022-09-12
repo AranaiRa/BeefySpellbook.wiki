@@ -1,8 +1,12 @@
 Alteration Spells
-* [Mend]
+> [[Mend]]
+
+---
 
 Destruction Spells
-* [Scour]
+> [[Scour]]
+
+---
 
 Mysticism Spells
-* [Chart]
+> [[Chart]]
