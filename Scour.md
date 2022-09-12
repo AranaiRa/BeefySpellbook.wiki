@@ -8,13 +8,13 @@
 
 Any diseases the victim has are removed. The victim then suffers heavy health and stamina damage based on how many diseases were eliminated using the following formula.
 
-`CommonDamage = (CommonDiseaseTotal * 2) * (max(0,min(100,ResistCommonDisease)) / 100)`
-`BlightDamage = (BlightDiseaseTotal * 3) * (max(0,min(100,ResistBlightDisease)) / 100)`
+CommonDamage = `(CommonDiseaseTotal * 2) * (max(0,min(100,ResistCommonDisease - WeaknessToCommonDisease)) / 100)`
+
+BlightDamage = `(BlightDiseaseTotal * 3) * (max(0,min(100,ResistBlightDisease - WeaknessToBlightDisease)) / 100)`
+
 `(CommonDamage + BlightDamage) * (30 * (0.5 + (Potency / 200))`
 
-If the victim has Corprus disease, Scour spells have no effect.
-
-`(min(Magnitude, 100) / 50)^2 * ( (Int * 1.25)^2 + (Wil * 0.75)^2 )`
+If the victim has Corprus disease, Scour spells have no effect. Resist/Weakness to Magicka has no effect on Scour as disease resistance/weakness effects factor into the formula already.
 
 ***
 
