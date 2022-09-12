@@ -10,3 +10,5 @@
 
 ## Mysticism
 > [[Chart]]
+
+---
