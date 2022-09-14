@@ -14,7 +14,7 @@ Stores (`Magnitude`)% of the player's current magicka in a suitable jewel. Depen
 * Emeralds keep 80% of the reserved magicka
 * Pearls keep 70% of the reserved magicka
 
-Magicka-laden jewels become a different inventory item entirely, and cannot be used for alchemy until the magicka is drawn out of the jewel. Magicka can be drawn from a jewel by dropping it on top of the player's model in the inventory screen.
+Magicka-laden jewels become a different inventory item entirely, and cannot be used for alchemy until the magicka is drawn out of the jewel. Magicka can be drawn from a jewel by dropping it on top of the player's model in the inventory screen. If the player does not have sufficient magicka capacity to absorb all of the magicka stored in a jewel, the excess is lost.
 
 If no suitable jewel is in the player's inventory there is no effect and no magicka is spent.
 
