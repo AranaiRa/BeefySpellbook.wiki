@@ -10,5 +10,6 @@
 
 ## Mysticism
 > [[Chart]]
+> [[Reserve Magicka]]
 
 ---
