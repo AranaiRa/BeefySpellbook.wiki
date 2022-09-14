@@ -1,15 +1,15 @@
 ## Alteration
-> [[Mend]]
+* [[Mend]]
 
 ---
 
 ## Destruction
-> [[Scour]]
+* [[Scour]]
 
 ---
 
 ## Mysticism
-> [[Chart]]
-> [[Reserve Magicka]]
+* [[Chart]]
+* [[Reserve Magicka]]
 
 ---
